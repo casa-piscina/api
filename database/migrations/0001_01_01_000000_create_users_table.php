@@ -17,6 +17,15 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
+            $table->string('cpf', 14)->unique();
+            $table->string('phone', 15)->nullable();
+            $table->string('cep', 9)->nullable();
+            $table->string('address', 255)->nullable();
+            $table->string('number', 4)->nullable();
+            $table->string('complement',255)->nullable();
+            $table->string('neighborhood', 255)->nullable();
+            $table->string('city', 255)->nullable();
+            $table->string('state', 255)->nullable();
             $table->rememberToken();
             $table->timestamps();
         });
